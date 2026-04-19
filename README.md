@@ -1,4 +1,4 @@
-# Bingo shell
+### Bingo shell
 A minimal custom command-line shell impleementation written in modern C++.
 
 ## Build & Compile
