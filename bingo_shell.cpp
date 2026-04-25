@@ -17,8 +17,19 @@ int main() {
     sizeof(original_dir));
     string input;
     string cd="C:/";
+    string username="default";
+    string password="";
     cout<<"Welcome to Bingo shell!\n";
     cout<<"Bingo shell version 1.0.0\n";
+    cout<<"Please enter your username:";
+    cin>>username;
+    cout<<"\nPlease enter your password:";
+    cin>>password;
+    #ifdef _WIN32
+    system("cls");
+    #else
+    system("clear");
+    #endif
     for(;;) {
         cout<<cd<<">";
         getline(cin,input);
@@ -53,6 +64,9 @@ int main() {
         if(input=="help") {
             system((string(original_dir)+"/help").c_str());
             continue;
+        }
+        if(input=="whoami") {
+            cout<<username<<"\n";
         }
         size_t first_name=input.find(' ');
         string cmd=input.substr(0,first_name);
