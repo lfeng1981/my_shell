@@ -12,3 +12,4 @@ target_link_libraries(bingo_shell
 add_executable(my_help help.cpp)
 set_target_properties(my_help PROPERTIES OUTPUT_NAME "help")
 add_executable(echo echo.cpp)
+add_executable(clear chear.cpp)
